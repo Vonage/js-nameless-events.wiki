@@ -1,10 +1,3 @@
-<a href="https://www.vonage.com/">
-    <img src="public/logo.png" alt="Vonage logo" title="Vonage" align="right" height="60" />
-</a>
-
-# js-nameless-events
-Pick badges here: https://poser.pugx.org/
-
 Library providing nameless events features.
 
 ## Table of content
